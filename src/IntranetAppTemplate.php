@@ -75,7 +75,7 @@ class IntranetAppTemplate implements IntranetAppInterface, ProvidesManualsInterf
                 description: 'Demo-Typ für die Template-App – in echten Apps durch fachliche Events ersetzen.',
                 mandatory: false,
                 defaultEnabled: true,
-                defaultChannels: ['inbox'],
+                defaultChannels: ['inbox', 'mail'],
             ),
         ];
     }
